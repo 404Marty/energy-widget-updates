@@ -1,2 +1,7 @@
-# energy-widget-updates
-Signed Android APK updates for the кДж → ккал widget
+# Обновления виджета «кДж → ккал»
+
+Здесь доступны подписанные APK для Android 8.0 и новее.
+
+[Скачать последнюю версию](https://github.com/404Marty/energy-widget-updates/releases/latest)
+
+Установи версию 1.8 поверх прежней. Для дальнейших обновлений открой приложение, нажми «Проверить обновления» и подтверди установку в Android. Для скачивания вход в GitHub не требуется.
